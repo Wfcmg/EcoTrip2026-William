@@ -11,7 +11,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.ecotrip2026"
-        minSdk = 24 // Nivel mínimo recomendado para asegurar compatibilidad amplia
+        minSdk = 26 // Nivel mÃ­nimo recomendado para asegurar compatibilidad amplia
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
@@ -37,6 +37,8 @@ dependencies {
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.ui)
